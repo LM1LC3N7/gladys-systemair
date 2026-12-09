@@ -6,8 +6,8 @@
     "en": "Systemair SAVE ventilation (VTR, VSR, VSC), local Modbus TCP: modes, temperatures, alarms.",
     "fr": "Ventilation Systemair SAVE (VTR, VSR, VSC), Modbus TCP local : modes, températures, alarmes."
   },
-  "version": "0.1.2",
-  "docker_image": "ghcr.io/lm1lc3n7/gladys-systemair:0.1.2",
+  "version": "0.1.3",
+  "docker_image": "ghcr.io/lm1lc3n7/gladys-systemair:0.1.3",
   "gladys_version": ">=5.1.0",
   "cover_image": "https://raw.githubusercontent.com/LM1LC3N7/gladys-systemair/main/cover.png",
   "categories": ["climate", "environment"],
