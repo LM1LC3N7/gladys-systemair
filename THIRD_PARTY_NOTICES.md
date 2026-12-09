@@ -65,3 +65,7 @@ SOFTWARE.
 
 `test/kit/` copies parts of gladys-testkit (Apache-2.0, same author as this
 integration): the TCP server and the real clock of the tests.
+
+## Trademarks
+
+Systemair and its logo are trademarks of Systemair AB. This integration is unofficial, is not affiliated with Systemair and is not endorsed or sponsored by Systemair AB.

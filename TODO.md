@@ -128,3 +128,4 @@ up to date at the end of every milestone.
   accepts them).
 - **Not done**: scenes, widgets, setpoints, schedules, clock, alarm and
   filter resets, accessory sensors, RPM, air flows, Bluetooth (none).
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = https://www.systemair.com/assets/brand/systemair/logo.svg (brand asset folder of the official site, next to its favicons; the header markup is rendered by script so not read directly). Terms (/en/terms-conditions) are sales terms with no logo rule. Owner read in the footer: Systemair AB.

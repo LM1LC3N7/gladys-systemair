@@ -8,8 +8,7 @@ no password): active mode, ventilation on, fans running, supply, extract
 and outdoor temperatures, supply setpoint, extract humidity, fan outputs,
 days before the filter change, alarms A, B and C; the mode and "Start the
 ventilation" behind an off-by-default option, and "Stop the ventilation"
-never behind that option. **Never tested with a real device. Not affiliated
-with Systemair.** Modbus TCP has no authentication: keep the gateway on a
+never behind that option. **Never tested with a real device.** Systemair and its logo are trademarks of Systemair AB. This integration is unofficial, is not affiliated with Systemair and is not endorsed or sponsored by Systemair AB. Modbus TCP has no authentication: keep the gateway on a
 trusted network.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).

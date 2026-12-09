@@ -2,8 +2,7 @@
 
 Affiche une ventilation double flux **Systemair SAVE** (VTR, VSR, VSC à
 régulation SAVE, panneau SAVE Touch ou SAVE Light) dans Gladys, en **Modbus
-TCP** sur votre réseau local, sans cloud ni compte. Intégration non
-officielle, **sans lien avec Systemair**. **Jamais testé avec un vrai
+TCP** sur votre réseau local, sans cloud ni compte. Systemair et son logo sont des marques de Systemair AB. Cette intégration est non officielle, sans lien avec Systemair ni approuvée par Systemair AB. **Jamais testé avec un vrai
 appareil** : elle lit et écrit les registres de la « Modbus Variable List »
 de Systemair (révision 36, logiciel de carte mère 2.0) comme les utilise
 l’intégration libre home-assistant-systemair-modbus (Home Assistant) ;

@@ -3,7 +3,7 @@
 Shows a **Systemair SAVE** heat recovery ventilation unit (VTR, VSR, VSC
 with the SAVE controller, SAVE Touch or SAVE Light panel) in Gladys, through
 **Modbus TCP** on your local network, without any cloud or account.
-Unofficial integration, **not affiliated with Systemair**. **Never tested
+Systemair and its logo are trademarks of Systemair AB. This integration is unofficial, is not affiliated with Systemair and is not endorsed or sponsored by Systemair AB. **Never tested
 with a real device**: it reads and writes the registers of Systemair's
 "Modbus Variable List" (revision 36, main board software 2.0) as the
 open-source home-assistant-systemair-modbus integration (Home Assistant)
